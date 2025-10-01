@@ -1,2 +1,23 @@
-# Expenditure-Analyser-
-A simple Python Tkinter application to track daily expenses. Users can add items with quantity and cost, view total expenditure in a structured format, and analyze spending. Future upgrades include saving data, generating reports, and expense visualization
+# 💸 Expenditure Tracker (Tkinter)
+
+A simple **Expenditure Tracker Desktop Application** built using **Python Tkinter**.  
+This project allows users to add daily expenses, view them in a structured format, and analyze spending.  
+
+---
+
+## 🚀 Features
+- 🖥️ Graphical User Interface (Tkinter)
+- 🛍️ Add item name, quantity, and cost per unit
+- 🧹 Clear input fields easily
+- 📊 Display expenses in a tabular format
+- 🔎 Future scope: Expense analysis with charts
+
+---
+
+## 🛠 Tech Stack
+- **Language:** Python  
+- **Library:** Tkinter (for GUI)  
+
+---
+
+## 📂 Project Structure
